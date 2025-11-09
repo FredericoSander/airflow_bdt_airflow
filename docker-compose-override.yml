@@ -1,0 +1,7 @@
+services:
+  scheduler:
+    volumes:
+      - ./dbt/workshop_airflow_dbt_data_warehouse/first_dw:/usr/local/airflow/dbt/first_dw
+  dag-processor:
+    volumes:
+      - ./dbt/workshop_airflow_dbt_data_warehouse/first_dw:/usr/local/airflow/dbt/first_dw
